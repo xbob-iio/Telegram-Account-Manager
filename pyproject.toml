@@ -1,0 +1,15 @@
+[project]
+name = "telegram-account-manager"
+version = "0.1.0"
+description = "Modern Windows desktop app for managing Telegram Telethon accounts, proxies, APIs, and logs."
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt6>=6.7",
+    "Telethon>=1.36",
+    "aiosqlite>=0.20",
+    "PySocks>=1.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
